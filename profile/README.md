@@ -1,17 +1,20 @@
 # 건설기준 디지털 아카이브
 
-국가건설기준 KDS·KCS를 책자와 개정판별로 찾아보고 비교할 수 있도록 정리하는 연구 프로젝트입니다. 국가건설기준센터의 공식 GitHub 조직은 아닙니다.
+국가건설기준 KDS·KCS를 책자와 판본별로 읽고 비교할 수 있도록 공개하는 연구 프로젝트입니다. Markdown 본문과 원본 이미지, 절별 색인어, 절·식·표·그림 참조관계를 제공합니다. 국가건설기준센터의 공식 GitHub 조직은 아닙니다.
 
-## 데이터
+## 바로 시작하기
 
-| 자료 | 내용 |
+- 브라우저에서 [KDS 설계기준](https://github.com/Construction-Standards-KR/KCSC/tree/main/data/KDS) 또는 [KCS 표준시방서](https://github.com/Construction-Standards-KR/KCSC/tree/main/data/KCS)를 찾아봅니다.
+- 터미널이나 MCP 클라이언트에서는 [KCSC-tools](https://github.com/Construction-Standards-KR/KCSC-tools)를 사용합니다. 조회에는 API 키가 필요하지 않습니다.
+- 책자가 없거나 원하는 판본이 보이지 않으면 [수집·보관 상태](https://github.com/Construction-Standards-KR/KCSC/blob/main/data/_inventory/api_tracking.json)를 확인합니다.
+
+## 저장소
+
+| 저장소 | 역할 |
 | --- | --- |
-| [KDS 설계기준](https://github.com/Hajiie/KCSC/tree/main/data/KDS) | 책자별 최신 Markdown과 보관된 개정판 |
-| [KCS 표준시방서](https://github.com/Hajiie/KCSC/tree/main/data/KCS) | 책자별 최신 Markdown과 보관된 개정판 |
-| [수집 상태](https://github.com/Hajiie/KCSC/blob/main/data/_inventory/api_tracking.json) | 보관 완료, API 본문 부재, 변환 검토 상태 |
+| [KCSC](https://github.com/Construction-Standards-KR/KCSC) | 판본별 Markdown·이미지·색인어·참조관계 보관 |
+| [KCSC-tools](https://github.com/Construction-Standards-KR/KCSC-tools) | 책자, 판본, 절을 검색하고 조회하는 CLI·MCP |
+| [KCSC-pipeline](https://github.com/Construction-Standards-KR/KCSC-pipeline) | KCSC API 수집, 정기 실행, 검증된 결과 발행 |
+| [KCSC-compiler](https://github.com/Construction-Standards-KR/KCSC-compiler) | API 응답을 읽을 수 있는 판본별 자료로 변환하고 검증 |
 
-Markdown에는 표를 보존하고, 그림과 식에 포함된 이미지 원본을 함께 제공합니다. 판본별 절 색인어와 절·식·표·그림 참조관계는 각 책자의 `revisions/`에 JSON으로 기록합니다.
-
-## 개정 이력
-
-[국가건설기준센터 API](https://kcsc.re.kr/support/api)로 현행판을 조회합니다. 새 개정판은 기존 파일을 덮어쓰지 않고 추가합니다. API로 본문을 조회할 수 없는 과거 판본은 개정 정보만 기록합니다. 설계·시공에 인용할 때는 공식 원문과 시행일을 확인하세요.
+새 개정판은 기존 판본을 덮어쓰지 않고 추가합니다. API에 본문이 없거나 검증을 통과하지 못한 판본은 보관 여부와 사유를 목록에 남깁니다. 설계·시공에 적용할 때는 [국가건설기준센터](https://www.kcsc.re.kr)의 공식 원문과 적용일을 확인하세요.
