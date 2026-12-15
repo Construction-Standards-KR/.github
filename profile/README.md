@@ -5,6 +5,7 @@
 ## 바로 시작하기
 
 - 브라우저에서 [KDS 설계기준](https://github.com/Construction-Standards-KR/KCSC/tree/main/data/KDS) 또는 [KCS 표준시방서](https://github.com/Construction-Standards-KR/KCSC/tree/main/data/KCS)를 찾아봅니다.
+- LaTeX가 준비된 수식은 판본 본문에 수식으로 표시하고, 나머지 수식은 원본 이미지로 표시합니다. [KDS 31 40 20 예시](https://github.com/Construction-Standards-KR/KCSC/blob/main/data/KDS/KDS314020/latest.md)
 - CLI는 `python -m pip install kcsc-tools`로 설치합니다. MCP 클라이언트는 [KCSC-tools 설정 안내](https://github.com/Construction-Standards-KR/KCSC-tools#mcp)를 참고하세요. 조회에는 API 키가 필요하지 않습니다.
 - 책자가 없거나 원하는 판본이 보이지 않으면 [수집·보관 상태](https://github.com/Construction-Standards-KR/KCSC/blob/main/data/_inventory/api_tracking.json)를 확인합니다.
 
